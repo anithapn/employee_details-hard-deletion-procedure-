@@ -1,21 +1,21 @@
-package com.developer.hrmbackend.Employee;
-
-import jakarta.persistence.*;
+package com.developer.hrmbackend.model.io;
 import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-@Entity
 @AllArgsConstructor
 @NoArgsConstructor
-@Table(name="Employee")
+@Builder
 @Data
-public class Employee {
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Integer empId;
+public class EmployeeRequest {
+
+    private String  empId;
+    private  String emailId;
     private String empName;
     private  String empAddress;
     private double  empSalary;
+
+
 
 }
